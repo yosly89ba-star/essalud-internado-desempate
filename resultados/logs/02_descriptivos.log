@@ -1,0 +1,31 @@
+2026-12-28 12:58:09 | Inicio 02_descriptivos | semilla 20261119 | bootstrap 1000
+2026-12-28 12:58:09 | Tabla: flujo_registros.csv
+ anio  publicados  ausentes  anulados  puntaje_cero  validos  universidades  en_empate  excluidos  pct_empate
+ 2026        3749       197         0            60     3492             38       3482        257        99.7
+ 2027        3685       219         1             0     3465             39       3448        220        99.5
+2026-12-28 12:58:11 | Figura: fig1_flujo (png, pdf, tiff)
+2026-12-28 12:58:11 | Tabla: tabla1_descriptivos.csv
+                         n  universidades  pct_privada puntaje_media_de  puntaje_mediana_riq nota_media_de     nota_mediana_riq  seleccionados  pct_seleccionados  pct_en_empate
+anio grupo                                                                                                                                                                      
+2026 ANCASH            910             15         82.0      9.91 (2.07)    9.80 [8.40–11.40]  14.14 (1.37)  14.09 [13.14–15.12]             73                8.0          100.0
+     AREQUIPA          531             13         75.0      9.37 (2.10)    9.20 [7.80–10.80]  15.35 (1.06)  15.46 [14.67–16.06]             29                5.5           98.9
+     GESTION_PRIVADA  2682             18        100.0      9.58 (2.17)    9.60 [8.00–11.00]  14.73 (1.33)  14.87 [13.91–15.71]            202                7.5           99.8
+     GESTION_PUBLICA   810             20          0.0     10.81 (2.36)   11.00 [9.20–12.60]  14.92 (1.14)  15.00 [14.07–15.88]            159               19.6           99.4
+     LIMA             2051             37         75.0      9.98 (2.38)   10.00 [8.20–11.80]  14.91 (1.19)  15.00 [14.00–15.80]            259               12.6           99.8
+     TOTAL            3492             38         76.8      9.87 (2.27)    9.80 [8.20–11.60]  14.77 (1.29)  14.89 [13.95–15.75]            361               10.3           99.7
+2027 ANCASH            818             13         77.9     14.55 (2.44)  14.80 [13.00–16.40]  14.31 (1.37)  14.17 [13.31–15.45]            176               21.5           98.9
+     AREQUIPA          421             14         72.2     14.01 (2.26)  14.00 [12.40–15.80]  15.34 (1.09)  15.48 [14.83–16.01]            112               26.6           99.0
+     GESTION_PRIVADA  2670             19        100.0     13.99 (2.52)  14.20 [12.20–15.80]  14.86 (1.24)  14.95 [14.00–15.78]            493               18.5           99.4
+     GESTION_PUBLICA   795             20          0.0     15.18 (2.28)  15.40 [13.80–17.00]  14.91 (1.14)  14.96 [14.06–15.86]            265               33.3           99.9
+     LIMA             2226             38         77.7     14.21 (2.58)  14.40 [12.45–16.20]  14.99 (1.11)  15.02 [14.22–15.80]            470               21.1           99.8
+     TOTAL            3465             39         77.1     14.27 (2.51)  14.40 [12.60–16.20]  14.87 (1.22)  14.95 [14.01–15.80]            758               21.9           99.5
+2026-12-28 12:58:11 | Tabla: universidades_notas_enteras.csv
+ anio cod_univ  prop_notas_enteras
+ 2026      U10               0.943
+ 2026      U37               0.703
+ 2027      U11               1.000
+2026-12-28 12:58:11 | Tabla: tabla_empates.csv
+ anio  en_empate  pct_en_empate  grupos  tam_mediana  tam_p25  tam_p75  tam_max  empatan_tambien_en_nota  universidades_notas_enteras
+ 2026       3482           99.7     160           16        6       32       68                      256                            2
+ 2027       3448           99.5     164           13        7       28       77                       64                            1
+2026-12-28 12:58:11 | Fin (2 s)

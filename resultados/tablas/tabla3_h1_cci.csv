@@ -1,0 +1,7 @@
+anio,medida,cci,ic95_inf,ic95_sup,n,universidades,bootstrap_validos
+2026,Nota universitaria,0.528,0.434,0.59,3492,38,1000
+2026,Puntaje del examen,0.228,0.152,0.29,3492,38,1000
+2026,Diferencia (nota − examen),0.3,0.194,0.391,3492,38,1000
+2027,Nota universitaria,0.548,0.44,0.62,3465,39,1000
+2027,Puntaje del examen,0.246,0.153,0.318,3465,39,1000
+2027,Diferencia (nota − examen),0.302,0.181,0.403,3465,39,1000

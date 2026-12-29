@@ -1,0 +1,76 @@
+seccion,cifra,anio,valor,fuente
+3.1,publicados,2026,3749,flujo_registros
+3.1,ausentes,2026,197,flujo_registros
+3.1,anulados,2026,0,flujo_registros
+3.1,puntaje_cero,2026,60,flujo_registros
+3.1,validos,2026,3492,flujo_registros
+3.1,universidades,2026,38,flujo_registros
+3.1,pct_empate,2026,99.7,flujo_registros
+3.1,publicados,2027,3685,flujo_registros
+3.1,ausentes,2027,219,flujo_registros
+3.1,anulados,2027,1,flujo_registros
+3.1,puntaje_cero,2027,0,flujo_registros
+3.1,validos,2027,3465,flujo_registros
+3.1,universidades,2027,39,flujo_registros
+3.1,pct_empate,2027,99.5,flujo_registros
+3.1,grupos,2026,160,tabla_empates
+3.1,tam_mediana,2026,16,tabla_empates
+3.1,tam_max,2026,68,tabla_empates
+3.1,empatan_tambien_en_nota,2026,256,tabla_empates
+3.1,universidades_notas_enteras,2026,2,tabla_empates
+3.1,grupos,2027,164,tabla_empates
+3.1,tam_mediana,2027,13,tabla_empates
+3.1,tam_max,2027,77,tabla_empates
+3.1,empatan_tambien_en_nota,2027,64,tabla_empates
+3.1,universidades_notas_enteras,2027,1,tabla_empates
+3.2,correlacion_total,2026,0.386 [0.257; 0.526],tabla2_correlaciones
+3.2,correlacion_dentro,2026,0.565 [0.524; 0.602],tabla2_correlaciones
+3.2,correlacion_entre,2026,0.121 [-0.216; 0.465],tabla2_correlaciones
+3.2,correlacion_total,2027,0.426 [0.273; 0.578],tabla2_correlaciones
+3.2,correlacion_dentro,2027,0.599 [0.563; 0.627],tabla2_correlaciones
+3.2,correlacion_entre,2027,0.248 [-0.12; 0.559],tabla2_correlaciones
+3.3,cci Nota universitaria,2026,0.528 [0.434; 0.59],tabla3_h1_cci
+3.3,cci Puntaje del examen,2026,0.228 [0.152; 0.29],tabla3_h1_cci
+3.3,cci Diferencia (nota − examen),2026,0.3 [0.194; 0.391],tabla3_h1_cci
+3.3,cci Nota universitaria,2027,0.548 [0.44; 0.62],tabla3_h1_cci
+3.3,cci Puntaje del examen,2027,0.246 [0.153; 0.318],tabla3_h1_cci
+3.3,cci Diferencia (nota − examen),2027,0.302 [0.181; 0.403],tabla3_h1_cci
+3.4,de_universidad,2026,0.92,tabla4_h2_modelo
+3.4,cci_condicional,2026,0.617,tabla4_h2_modelo
+3.4,p_lr,2026,0.0,tabla4_h2_modelo
+3.4,de_universidad,2027,0.893,tabla4_h2_modelo
+3.4,cci_condicional,2027,0.638,tabla4_h2_modelo
+3.4,p_lr,2027,0.0,tabla4_h2_modelo
+3.4,estabilidad_r,2026-2027,0.915 [0.831; 0.958] (32 univ.),tabla5_h2_estabilidad
+3.5,Nota universitaria (sin ajustar),2026,0.52 [-0.063; 1.104] p=0.0807,tabla6_gestion_modelos
+3.5,Nota universitaria a igual puntaje,2026,0.696 [0.141; 1.25] p=0.0139,tabla6_gestion_modelos
+3.5,Puntaje del examen (DE),2026,-0.335 [-0.637; -0.032] p=0.0301,tabla6_gestion_modelos
+3.5,Nota universitaria (sin ajustar),2027,0.472 [-0.1; 1.045] p=0.1059,tabla6_gestion_modelos
+3.5,Nota universitaria a igual puntaje,2027,0.658 [0.126; 1.19] p=0.0153,tabla6_gestion_modelos
+3.5,Puntaje del examen (DE),2027,-0.332 [-0.636; -0.027] p=0.0327,tabla6_gestion_modelos
+3.5,PRIVADA % de postulantes / % seleccionados del grupo / % de los seleccionados,2026,76.8 / 7.5 / 56.0,tabla6b_gestion_seleccion
+3.5,PUBLICA % de postulantes / % seleccionados del grupo / % de los seleccionados,2026,23.2 / 19.6 / 44.0,tabla6b_gestion_seleccion
+3.5,PRIVADA % de postulantes / % seleccionados del grupo / % de los seleccionados,2027,77.1 / 18.5 / 65.0,tabla6b_gestion_seleccion
+3.5,PUBLICA % de postulantes / % seleccionados del grupo / % de los seleccionados,2027,22.9 / 33.3 / 35.0,tabla6b_gestion_seleccion
+3.6,Principal: efectos del mismo año: % cambia / cambio medio / % seleccionados cambia,2026,89.9 / 6.9 / 83.7,tabla7_desempate
+3.6,Principal: efectos del mismo año: % cambia / cambio medio / % seleccionados cambia,2027,89.3 / 6.51 / 87.7,tabla7_desempate
+3.6,Sensibilidad: 2027 con efectos de 2026: % cambia / cambio medio / % seleccionados cambia,2027,90.7 / 7.67 / 88.3,tabla7_desempate
+3.6,cambio medio PRIVADA,2026,0.5 [0.27; 0.72],tabla7b_desempate_gestion
+3.6,cambio medio PUBLICA,2026,-1.66 [-2.59; -0.83],tabla7b_desempate_gestion
+3.6,cambio medio PRIVADA,2027,0.85 [0.54; 1.15],tabla7b_desempate_gestion
+3.6,cambio medio PUBLICA,2027,-2.82 [-3.66; -1.82],tabla7b_desempate_gestion
+3.6,complementaria: aptos,2026,194.0,tabla8_complementaria_2026
+3.6,complementaria: vacantes,2026,155.0,tabla8_complementaria_2026
+3.6,complementaria: puntaje_corte,2026,12.4,tabla8_complementaria_2026
+3.6,complementaria: empatados_en_corte,2026,62.0,tabla8_complementaria_2026
+3.6,complementaria: cupos_para_el_empate,2026,23.0,tabla8_complementaria_2026
+3.6,complementaria: nota_limite,2026,16.0,tabla8_complementaria_2026
+3.6,complementaria: acceden_por_nota,2026,20.0,tabla8_complementaria_2026
+3.6,complementaria: van_a_sorteo,2026,7.0,tabla8_complementaria_2026
+3.6,complementaria: cupos_por_sorteo,2026,3.0,tabla8_complementaria_2026
+3.6,complementaria: no_acceden_por_nota,2026,35.0,tabla8_complementaria_2026
+3.6,complementaria: accedian_y_quedarian_fuera,2026,10.0,tabla8_complementaria_2026
+3.6,complementaria: no_accedian_y_entrarian,2026,6.0,tabla8_complementaria_2026
+3.6,complementaria: privadas_en_empate,2026,33.0,tabla8_complementaria_2026
+3.6,complementaria: privadas_acceden_por_nota,2026,14.0,tabla8_complementaria_2026
+3.6,complementaria: privadas_accederian_cf,2026,14.0,tabla8_complementaria_2026

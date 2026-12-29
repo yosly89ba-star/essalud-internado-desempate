@@ -1,0 +1,81 @@
+2026-12-28 13:00:16 | Inicio 04_multinivel | semilla 20261119 | bootstrap 1000
+2026-12-28 13:03:29 | H1 2026: bootstrap terminado (1000 réplicas válidas)
+2026-12-28 13:09:06 | H1 2027: bootstrap terminado (1000 réplicas válidas)
+2026-12-28 13:09:06 | Tabla: tabla3_h1_cci.csv
+ anio                     medida   cci  ic95_inf  ic95_sup    n  universidades  bootstrap_validos
+ 2026         Nota universitaria 0.528     0.434     0.590 3492             38               1000
+ 2026         Puntaje del examen 0.228     0.152     0.290 3492             38               1000
+ 2026 Diferencia (nota − examen) 0.300     0.194     0.391 3492             38               1000
+ 2027         Nota universitaria 0.548     0.440     0.620 3465             39               1000
+ 2027         Puntaje del examen 0.246     0.153     0.318 3465             39               1000
+ 2027 Diferencia (nota − examen) 0.302     0.181     0.403 3465             39               1000
+2026-12-28 13:09:08 | Tabla: tabla4_h2_modelo.csv
+ anio    n  universidades  beta_puntaje_z  beta_ic95_inf  beta_ic95_sup  var_universidad  de_universidad  var_residual  cci_condicional     lr    p_lr
+ 2026 3492             38           0.548          0.521          0.574            0.847           0.920         0.527            0.617 2759.7 0.0e+00
+ 2027 3465             39           0.575          0.549          0.600            0.798           0.893         0.452            0.638 2839.8 0.0e+00
+2026-12-28 13:09:08 | Tabla: tablaS3_efectos_universidad.csv
+cod_univ gestion  n_2026  efecto_2026  ic95_inf_2026  ic95_sup_2026  n_2027  efecto_2027  ic95_inf_2027  ic95_sup_2027
+     U01 PRIVADA    88.0         1.45           1.30           1.61    62.0         1.56           1.40           1.73
+     U02 PRIVADA   264.0         0.99           0.91           1.08   226.0         0.87           0.78           0.96
+     U03 PRIVADA    29.0         1.11           0.85           1.37    36.0         1.25           1.03           1.47
+     U04 PRIVADA   297.0        -0.71          -0.79          -0.62   271.0        -0.65          -0.73          -0.57
+     U05 PRIVADA   208.0         0.49           0.39           0.59   353.0         0.52           0.45           0.59
+     U06 PRIVADA   156.0         0.13           0.01           0.24   190.0         0.22           0.12           0.31
+     U07 PRIVADA    47.0        -0.62          -0.83          -0.41    17.0        -0.18          -0.49           0.14
+     U08 PRIVADA   286.0         0.37           0.29           0.45   123.0         0.48           0.36           0.60
+     U09 PUBLICA    19.0        -0.76          -1.08          -0.44    15.0        -0.51          -0.84          -0.17
+     U10 PUBLICA    35.0         0.00          -0.24           0.24    37.0        -0.05          -0.27           0.16
+     U11 PUBLICA     NaN          NaN            NaN            NaN    22.0        -1.62          -1.90          -1.35
+     U12 PUBLICA    37.0        -1.20          -1.43          -0.97    47.0        -1.65          -1.84          -1.46
+     U13 PUBLICA    68.0         0.44           0.27           0.61    65.0         0.43           0.27           0.60
+     U14 PUBLICA    33.0         0.87           0.63           1.12    36.0         0.46           0.24           0.67
+     U15 PUBLICA    42.0         0.36           0.14           0.57    94.0         0.52           0.38           0.65
+     U16 PUBLICA     8.0         0.07          -0.42           0.55    22.0        -0.32          -0.59          -0.04
+     U17 PUBLICA    45.0        -0.95          -1.16          -0.74    26.0        -0.55          -0.81          -0.30
+     U18 PUBLICA    35.0        -0.64          -0.87          -0.40    16.0        -0.12          -0.44           0.21
+     U19 PUBLICA    25.0        -0.53          -0.81          -0.25    36.0         0.21          -0.01           0.43
+     U20 PUBLICA    44.0        -1.03          -1.24          -0.81    39.0        -0.55          -0.76          -0.35
+     U21 PUBLICA    27.0        -0.44          -0.71          -0.17    25.0         0.07          -0.19           0.33
+     U22 PUBLICA    19.0        -1.14          -1.46          -0.81    25.0        -1.30          -1.56          -1.04
+     U23 PUBLICA    24.0        -1.62          -1.91          -1.34    22.0        -1.62          -1.89          -1.34
+     U24 PUBLICA    37.0        -0.59          -0.82          -0.36    30.0        -0.55          -0.79          -0.31
+     U25 PUBLICA   136.0         0.73           0.61           0.85   122.0         0.64           0.53           0.76
+     U26 PUBLICA    40.0         0.74           0.52           0.97     NaN          NaN            NaN            NaN
+     U27 PUBLICA    21.0        -1.16          -1.47          -0.86    47.0        -1.17          -1.36          -0.98
+     U28 PUBLICA    94.0         0.27           0.12           0.42    49.0         0.10          -0.08           0.29
+     U29 PUBLICA    21.0         0.07          -0.23           0.38    20.0         1.25           0.96           1.54
+     U30 PRIVADA    39.0         0.88           0.65           1.10    33.0         0.93           0.71           1.16
+     U31 PRIVADA    44.0         1.25           1.04           1.46    90.0         1.13           0.99           1.27
+     U32 PRIVADA     NaN          NaN            NaN            NaN    44.0        -0.57          -0.77          -0.37
+     U33 PRIVADA    53.0         1.15           0.95           1.34    68.0         0.97           0.81           1.13
+     U34 PRIVADA   339.0        -1.92          -1.99          -1.84   336.0        -1.77          -1.84          -1.69
+     U35 PRIVADA    39.0        -0.70          -0.93          -0.48    46.0        -0.57          -0.77          -0.38
+     U36 PRIVADA   242.0         0.88           0.79           0.97   301.0         0.67           0.60           0.75
+     U37 PRIVADA   266.0        -0.68          -0.77          -0.60   222.0        -0.28          -0.37          -0.20
+     U38 PRIVADA   169.0        -0.10          -0.20           0.01   148.0         0.05          -0.05           0.16
+     U39 PRIVADA    33.0         1.59           1.35           1.84    25.0         0.50           0.24           0.77
+     U40 PRIVADA    83.0         0.94           0.78           1.09    79.0         1.19           1.04           1.33
+2026-12-28 13:09:08 | H2 2026: efectos de -1.92 a 1.59; IC excluye 0 en 34 de 38
+2026-12-28 13:09:08 | H2 2027: efectos de -1.77 a 1.56; IC excluye 0 en 32 de 39
+2026-12-28 13:09:08 | Tabla: tabla5_h2_estabilidad.csv
+                          muestra  universidades     r  ic95_inf  ic95_sup       p  rho_spearman
+  >= 20 postulantes en ambos años             32 0.915     0.831     0.958 2.4e-13         0.902
+todas las presentes en ambos años             37 0.912     0.834     0.954 4.3e-15         0.925
+2026-12-28 13:09:10 | Tabla: tabla6_gestion_modelos.csv
+ anio                          resultado  dif_privada_menos_publica  ic95_inf  ic95_sup      p
+ 2026   Nota universitaria (sin ajustar)                      0.520    -0.063     1.104 0.0807
+ 2026 Nota universitaria a igual puntaje                      0.696     0.141     1.250 0.0139
+ 2026            Puntaje del examen (DE)                     -0.335    -0.637    -0.032 0.0301
+ 2027   Nota universitaria (sin ajustar)                      0.472    -0.100     1.045 0.1059
+ 2027 Nota universitaria a igual puntaje                      0.658     0.126     1.190 0.0153
+ 2027            Puntaje del examen (DE)                     -0.332    -0.636    -0.027 0.0327
+2026-12-28 13:09:10 | Tabla: tabla6b_gestion_seleccion.csv
+ anio gestion  postulantes  universidades  pct_de_postulantes  seleccionados  pct_seleccionados_del_grupo  pct_de_los_seleccionados
+ 2026 PRIVADA         2682             18                76.8            202                          7.5                      56.0
+ 2026 PUBLICA          810             20                23.2            159                         19.6                      44.0
+ 2027 PRIVADA         2670             19                77.1            493                         18.5                      65.0
+ 2027 PUBLICA          795             20                22.9            265                         33.3                      35.0
+2026-12-28 13:09:15 | Figura: figS1_diagnostico_h2 (png, pdf, tiff)
+2026-12-28 13:09:15 | Diagnóstico 2026: asimetría residuos -0.49, curtosis 0.97
+2026-12-28 13:09:15 | Diagnóstico 2027: asimetría residuos -0.42, curtosis 1.07
+2026-12-28 13:09:15 | Fin (539 s)

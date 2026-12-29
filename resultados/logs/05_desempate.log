@@ -1,0 +1,17 @@
+2026-11-27 07:43:37 | Inicio 05_desempate | semilla 20261119 | bootstrap 1000
+2026-11-27 07:43:37 | Sensibilidad 2027: se excluyen 66 postulantes de universidades sin efecto en 2026 (['U11', 'U32'])
+2026-11-27 07:43:37 | Tabla: tabla7_desempate.csv
+                              analisis  anio  en_empate  pct_cambia_posicion  cambio_abs_medio  cambio_abs_p90  tau_kendall_mediana  seleccionados_en_empate  pct_seleccionados_cambia  cambio_medio_privada  cambio_medio_publica
+      Principal: efectos del mismo año  2026       3482                 89.9              6.90            16.0                0.488                      356                      83.7                  0.50                 -1.66
+      Principal: efectos del mismo año  2027       3448                 89.3              6.51            15.0                0.546                      756                      87.7                  0.85                 -2.82
+Sensibilidad: 2027 con efectos de 2026  2027       3382                 90.7              7.67            19.0                0.432                      753                      88.3                  0.87                 -2.95
+2026-11-27 07:45:46 | Tabla: tabla7b_desempate_gestion.csv
+ anio gestion    n  cambio_medio  ic95_inf  ic95_sup  pct_avanza  pct_retrocede
+ 2026 PRIVADA 2677          0.50      0.27      0.72        39.9           49.4
+ 2026 PUBLICA  805         -1.66     -2.59     -0.83        49.9           42.1
+ 2027 PRIVADA 2654          0.85      0.54      1.15        36.5           52.1
+ 2027 PUBLICA  794         -2.82     -3.66     -1.82        50.0           41.7
+2026-11-27 07:45:46 | Tabla: tabla8_complementaria_2026.csv
+ aptos  vacantes  puntaje_corte  empatados_en_corte  cupos_para_el_empate  nota_limite  acceden_por_nota  van_a_sorteo  cupos_por_sorteo  no_acceden_por_nota  accedian_y_quedarian_fuera  no_accedian_y_entrarian  privadas_en_empate  privadas_acceden_por_nota  privadas_accederian_cf
+   194       155           12.4                  62                    23         16.0                20             7                 3                   35                          10                        6                  33                         14                      14
+2026-11-27 07:45:46 | Fin (129 s)

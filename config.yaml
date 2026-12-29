@@ -1,0 +1,31 @@
+# Configuración del análisis: desempate con nota universitaria en el Internado Médico de EsSalud (2026-2027)
+# Todas las rutas son relativas a la carpeta del proyecto (donde está este archivo).
+
+rutas:
+  base: base/base_internado_2026_2027.csv
+  atributos: base/universidades_atributos.csv
+  salidas: resultados            # aquí se crean tablas/, figuras/, logs/ y datos/
+
+# Huellas SHA-256 (16 primeros caracteres) de las entradas usadas en el artículo.
+# 00_check_env.py avisa si un archivo no coincide.
+huellas_entrada:
+  base/base_2026.csv: 4f661ce3d7e4cd77
+  base/base_2027.csv: 1b3065cf9a1c5423
+  base/base_internado_2026_2027.csv: 224120aad24e2ac6
+  base/codigos_universidades.csv: e519e73e00218601
+  base/universidades_atributos.csv: f97c69509bd31878
+
+semilla: 20261119
+
+analisis:
+  n_boot: 1000                 # réplicas bootstrap por conglomerado (universidad)
+  min_postulantes: 20          # mínimo por universidad para correlación entre universidades y estabilidad
+  pct_notas_enteras: 0.5       # universidad "con notas enteras": más de esta proporción sin decimales
+  vacantes_complementaria_2026: 155   # RGG N.° 002520-GG-ESSALUD-2025
+  optimizadores: [bfgs, powell]       # se conserva el ajuste con mayor verosimilitud
+
+figuras:
+  idioma: en                  # es | en
+  formatos: [png, pdf, tiff]   # tiff para envío a revista
+  dpi: 600
+  ancho_doble_columna_pulg: 7.2

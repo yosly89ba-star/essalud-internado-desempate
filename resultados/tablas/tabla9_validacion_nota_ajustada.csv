@@ -1,0 +1,16 @@
+analisis,medida,nota_univ,nota_univ_ic95,nota_ajustada,nota_ajustada_ic95,diferencia,diferencia_ic95,n,universidades,bootstrap_validos
+Principal: 2027 con efectos de 2026 (fuera de muestra),total,0.418,0.272 a 0.574,0.633,0.571 a 0.682,0.215,0.023 a 0.388,3399,37,1000
+Principal: 2027 con efectos de 2026 (fuera de muestra),dentro,0.598,0.561 a 0.628,0.598,0.561 a 0.628,-0.0,-0.000 a 0.000,3399,37,1000
+Principal: 2027 con efectos de 2026 (fuera de muestra),entre,0.153,-0.215 a 0.497,0.634,0.368 a 0.806,0.481,0.103 a 0.852,3399,37,1000
+Principal: 2027 con efectos de 2026 (fuera de muestra),cci_condicional,0.625,0.493 a 0.701,0.212,0.087 a 0.328,-0.414,-0.554 a -0.249,3399,37,1000
+Principal: 2027 con efectos de 2026 (fuera de muestra),coincidencia_20,47.283,38.044 a 54.491,57.856,51.649 a 60.897,10.573,1.409 a 18.670,3399,37,1000
+Referencia: 2026 con efectos del mismo año,total,0.386,0.259 a 0.527,0.618,0.582 a 0.648,0.233,0.085 a 0.360,3492,38,1000
+Referencia: 2026 con efectos del mismo año,dentro,0.565,0.523 a 0.598,0.565,0.523 a 0.598,0.0,-0.000 a 0.000,3492,38,1000
+Referencia: 2026 con efectos del mismo año,entre,0.121,-0.214 a 0.446,0.989,0.959 a 0.997,0.868,0.534 a 1.194,3492,38,1000
+Referencia: 2026 con efectos del mismo año,cci_condicional,0.617,0.514 a 0.681,0.0,0.000 a 0.000,-0.617,-0.681 a -0.514,3492,38,1000
+Referencia: 2026 con efectos del mismo año,coincidencia_20,47.286,40.663 a 53.775,54.429,50.846 a 59.503,7.143,1.088 a 15.627,3492,38,1000
+Referencia: 2027 con efectos del mismo año,total,0.426,0.286 a 0.582,0.658,0.619 a 0.687,0.233,0.072 a 0.375,3465,39,1000
+Referencia: 2027 con efectos del mismo año,dentro,0.599,0.562 a 0.627,0.599,0.562 a 0.627,0.0,-0.000 a 0.000,3465,39,1000
+Referencia: 2027 con efectos del mismo año,entre,0.248,-0.129 a 0.561,0.989,0.964 a 0.996,0.741,0.427 a 1.116,3465,39,1000
+Referencia: 2027 con efectos del mismo año,cci_condicional,0.638,0.519 a 0.713,0.0,0.000 a 0.000,-0.638,-0.713 a -0.519,3465,39,1000
+Referencia: 2027 con efectos del mismo año,coincidencia_20,46.763,38.169 a 54.027,59.856,54.159 a 61.868,13.094,4.204 a 20.382,3465,39,1000

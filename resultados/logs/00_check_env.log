@@ -1,0 +1,16 @@
+2026-11-27 07:15:14 | Inicio 00_check_env | semilla 20261119 | bootstrap 1000
+2026-11-27 07:15:14 | Python 3.10.11 | Windows-10-10.0.26200-SP0
+2026-11-27 07:15:14 |   numpy        2.2.6
+2026-11-27 07:15:14 |   pandas       2.3.3
+2026-11-27 07:15:14 |   scipy        1.15.3
+2026-11-27 07:15:14 |   statsmodels  0.15.0
+2026-11-27 07:15:15 |   matplotlib   3.10.9
+2026-11-27 07:15:15 |   yaml         6.0.4
+2026-11-27 07:15:15 | OK       base/base_2026.csv  4f661ce3d7e4cd77  (esperada 4f661ce3d7e4cd77)
+2026-11-27 07:15:15 | OK       base/base_2027.csv  1b3065cf9a1c5423  (esperada 1b3065cf9a1c5423)
+2026-11-27 07:15:15 | OK       base/base_internado_2026_2027.csv  224120aad24e2ac6  (esperada 224120aad24e2ac6)
+2026-11-27 07:15:15 | OK       base/codigos_universidades.csv  e519e73e00218601  (esperada e519e73e00218601)
+2026-11-27 07:15:15 | OK       base/universidades_atributos.csv  f97c69509bd31878  (esperada f97c69509bd31878)
+2026-11-27 07:15:15 | Registros: 7434 | por año: {2026: 3749, 2027: 3685}
+2026-11-27 07:15:15 | Entorno y entradas verificados.
+2026-11-27 07:15:15 | Fin (0 s)

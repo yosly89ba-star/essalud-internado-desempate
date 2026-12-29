@@ -1,0 +1,5 @@
+base/base_2026.csv	4f661ce3d7e4cd77
+base/base_2027.csv	1b3065cf9a1c5423
+base/base_internado_2026_2027.csv	224120aad24e2ac6
+base/codigos_universidades.csv	e519e73e00218601
+base/universidades_atributos.csv	f97c69509bd31878

@@ -1,0 +1,3 @@
+muestra,universidades,r,ic95_inf,ic95_sup,p,rho_spearman
+>= 20 postulantes en ambos años,32,0.915,0.831,0.958,2.4e-13,0.902
+todas las presentes en ambos años,37,0.912,0.834,0.954,4.3e-15,0.925

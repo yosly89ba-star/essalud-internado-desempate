@@ -1,0 +1,7 @@
+anio,nivel,coef,r,ic95_inf,ic95_sup,n
+2026,total,Spearman,0.386,0.257,0.526,3492
+2026,dentro,Pearson (centrado),0.565,0.524,0.602,3492
+2026,entre,Spearman,0.121,-0.216,0.465,35
+2027,total,Spearman,0.426,0.273,0.578,3465
+2027,dentro,Pearson (centrado),0.599,0.563,0.627,3465
+2027,entre,Spearman,0.248,-0.12,0.559,36

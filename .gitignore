@@ -1,0 +1,14 @@
+# PDF y textos originales de EsSalud (contienen datos personales)
+pdf/
+txt/
+documentos/
+*.pdf
+!resultados/figuras/*.pdf
+
+# entorno y temporales
+venv/
+__pycache__/
+*.pyc
+resultados_prueba/
+.ipynb_checkpoints/
+~$*

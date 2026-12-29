@@ -1,0 +1,4 @@
+analisis,anio,en_empate,pct_cambia_posicion,cambio_abs_medio,cambio_abs_p90,tau_kendall_mediana,seleccionados_en_empate,pct_seleccionados_cambia,cambio_medio_privada,cambio_medio_publica
+Principal: efectos del mismo año,2026,3482,89.9,6.9,16.0,0.488,356,83.7,0.5,-1.66
+Principal: efectos del mismo año,2027,3448,89.3,6.51,15.0,0.546,756,87.7,0.85,-2.82
+Sensibilidad: 2027 con efectos de 2026,2027,3382,90.7,7.67,19.0,0.432,753,88.3,0.87,-2.95
